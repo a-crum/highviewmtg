@@ -22,8 +22,8 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#loans">Loan programs</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about" aria-current="page">About</a></li>
+        <li><a href="contact">Contact</a></li>
       </ul>
       <a class="btn btn--door btn--small" href="https://highview.my1003app.com/register">Apply online</a>
     </nav>
@@ -69,7 +69,7 @@
         <p>A Chicago native and proud Michigan State University graduate, Dan has deep roots in the community he calls home. He and his wife, Meg, reside in Glen Ellyn, Illinois, where they raised their three daughters.
           When he's not helping clients achieve their homeownership goals, you'll likely find him on the golf course, visiting his daughters in Los Angeles and St. Louis, or cheering on the Chicago sports teams with family and friends.</p>
         <p>For Dan and Highview Mortgage, success isn't simply measured by the number of loans closed or dollars financed. It's measured by the relationships built, the trust earned, and the clients who return and refer others for generations to come.</p>
-        <a class="btn btn--ink" href="contact.html">Contact Dan</a>
+        <a class="btn btn--ink" href="contact">Contact Dan</a>
       </div>
     </div>
 
@@ -117,11 +117,11 @@
     </div>
 
     <nav class="legal-links" aria-label="Legal">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="privacy-facts.html">Privacy Facts</a>
-      <a href="terms.html">Terms of Use</a>
+      <a href="privacy">Privacy Policy</a>
+      <a href="privacy-facts">Privacy Facts</a>
+      <a href="terms">Terms of Use</a>
       <a href="https://www.nmlsconsumeraccess.org" target="_blank" rel="noopener">Licensing Information</a>
-      <a href="contact.html">Contact Us</a>
+      <a href="contact">Contact Us</a>
     </nav>
   </div>
 
