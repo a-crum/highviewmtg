@@ -22,8 +22,8 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#loans">Loan programs</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="contact" aria-current="page">Contact</a></li>
       </ul>
       <a class="btn btn--door btn--small" href="https://highview.my1003app.com/register">Apply online</a>
     </nav>
@@ -115,11 +115,11 @@
     </div>
 
     <nav class="legal-links" aria-label="Legal">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="privacy-facts.html">Privacy Facts</a>
-      <a href="terms.html">Terms of Use</a>
+      <a href="privacy">Privacy Policy</a>
+      <a href="privacy-facts">Privacy Facts</a>
+      <a href="terms">Terms of Use</a>
       <a href="https://www.nmlsconsumeraccess.org" target="_blank" rel="noopener">Licensing Information</a>
-      <a href="contact.html">Contact Us</a>
+      <a href="contact">Contact Us</a>
     </nav>
   </div>
 
