@@ -59,8 +59,8 @@
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="index.html#loans">Loan programs</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="contact">Contact</a></li>
       </ul>
       <a class="btn btn--door btn--small" href="https://highview.my1003app.com/register">Apply online</a>
     </nav>
@@ -102,7 +102,7 @@
         <p>This Privacy Policy explains how we may collect, use, disclose, and safeguard information when you visit our website, contact our company, or use our online services.</p>
         <p>This website policy supplements, but does not replace, any financial privacy notice provided to consumers under applicable federal law.</p>
         </div>
-        <div class="legal-pair"><a href="privacy-facts.html">Read our Privacy Facts notice</a><a href="terms.html">Terms of Service</a></div>
+        <div class="legal-pair"><a href="privacy-facts">Read our Privacy Facts notice</a><a href="terms">Terms of Service</a></div>
 
       <section id="s1" aria-labelledby="h1">
         <h2 id="h1">1. Information We Collect</h2>
@@ -272,11 +272,11 @@
         </div>
 
         <nav class="legal-links" aria-label="Legal">
-          <a href="privacy.html" aria-current="page">Privacy Policy</a>
-          <a href="privacy-facts.html">Privacy Facts</a>
-          <a href="terms.html">Terms of Service</a>
+          <a href="privacy" aria-current="page">Privacy Policy</a>
+          <a href="privacy-facts">Privacy Facts</a>
+          <a href="terms">Terms of Service</a>
           <a href="https://www.nmlsconsumeraccess.org" target="_blank" rel="noopener">Licensing Information</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="contact">Contact Us</a>
         </nav>
       </div>
 
