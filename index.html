@@ -54,29 +54,29 @@
 
     <div class="hero-art" id="hero-art" aria-hidden="true">
       <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg">
-        <rect x="-2000" y="388" width="4480" height="40" fill="#0c1b2e"/>
-        <rect x="316" y="62" width="34" height="70" fill="#0c1b2e"/>
-        <polygon points="36,178 240,46 444,178" fill="#0c1b2e"/>
-        <rect x="60" y="172" width="360" height="218" fill="#6B788A"/>
-        <g fill="#f7d77a">
+        <rect class="hero-house-ground" x="-2000" y="388" width="4480" height="40"/>
+        <rect class="hero-house-chimney" x="316" y="62" width="34" height="70"/>
+        <polygon class="hero-house-roof" points="36,178 240,46 444,178"/>
+        <rect class="hero-house-wall" x="60" y="172" width="360" height="218"/>
+        <g class="hero-house-window">
           <rect x="92" y="222" width="84" height="84" rx="2"/>
           <rect x="304" y="222" width="84" height="84" rx="2"/>
         </g>
-        <g stroke="#1e4466" stroke-width="5">
+        <g class="hero-house-window-grid">
           <path d="M134 222v84M92 264h84"/>
           <path d="M346 222v84M304 264h84"/>
         </g>
-        <path d="M200 390V270a40 40 0 0 1 80 0v120z" fill="#0c1b2e"/>
-        <path class="door-light" d="M200 390V270a40 40 0 0 1 80 0v120z" fill="#ffe3a0"/>
-        <polygon class="door-light" points="200,390 280,390 330,420 150,420" fill="#ffe3a0" opacity=".35"/>
+        <path class="hero-house-wall-dark" d="M200 390V270a40 40 0 0 1 80 0v120z"/>
+        <path class="door-light" d="M200 390V270a40 40 0 0 1 80 0v120z"/>
+        <polygon class="door-light-glow" points="200,390 280,390 330,420 150,420"/>
         <g class="door-panel">
-          <path d="M200 390V270a40 40 0 0 1 80 0v120z" fill="#18345C"/>
-          <path d="M212 384V272a28 28 0 0 1 56 0v112z" fill="none" stroke="#6B788A" stroke-width="3"/>
-          <circle cx="266" cy="338" r="4.5" fill="#0c1b2e"/>
+          <path class="door-panel-path" d="M200 390V270a40 40 0 0 1 80 0v120z"/>
+          <path class="door-panel-detail" d="M212 384V272a28 28 0 0 1 56 0v112z"/>
+          <circle class="door-knob" cx="266" cy="338" r="4.5"/>
         </g>
-        <circle cx="292" cy="290" r="11" fill="#f7d77a" opacity=".25"/>
-        <rect x="289" y="285" width="6" height="10" rx="2" fill="#f7d77a"/>
-        <rect x="186" y="386" width="108" height="8" fill="#9fb2c6"/>
+        <circle class="porch-light-glow" cx="292" cy="290" r="11"/>
+        <rect class="porch-light" x="289" y="285" width="6" height="10" rx="2"/>
+        <rect class="porch-step" x="186" y="386" width="108" height="8"/>
       </svg>
     </div>
 
@@ -259,7 +259,7 @@
     <div class="legal">
   <div class="legal-top">
     <div class="equal-housing">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 2 14h4v16h20V14h4z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M10 15h12M10 21h12" stroke="#fff" stroke-width="2.4"/></svg>
+      <svg class="equal-housing-symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 2 14h4v16h20V14h4z"/><path d="M10 15h12M10 21h12"/></svg>
       Equal Housing Opportunity
     </div>
 

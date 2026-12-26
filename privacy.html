@@ -12,43 +12,6 @@
   <link rel="icon" type="image/png" href="/images/highview_site_icon_180.png">
   <link rel="icon" href="/images/favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="/images/highview_site_icon_180.png">
-  <style>
-    /* Legal pages: layout for long-form policy text. Uses the site's own fonts and colors where defined. */
-    .legal-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;align-items:start}
-    @media (min-width:900px){.legal-layout{grid-template-columns:240px minmax(0,1fr);gap:3.5rem}}
-    .legal-toc{font-size:.95rem}
-    .legal-toc h2{font-size:1rem;margin:0 0 .75rem}
-    .legal-toc ol{list-style:none;margin:0;padding:0}
-    .legal-toc li{margin:0}
-    .legal-toc a{display:block;padding:.3rem 0 .3rem .75rem;border-left:2px solid rgba(128,128,128,.3);text-decoration:none;color:inherit}
-    .legal-toc a:hover,.legal-toc a:focus-visible{border-left-color:currentColor;text-decoration:underline}
-    @media (min-width:900px){.legal-toc{position:sticky;top:1.5rem}}
-    .legal-doc{max-width:60rem}
-    .legal-doc .intro p{font-size:1.05rem}
-    .legal-doc section{margin:0 0 2.25rem;scroll-margin-top:1.5rem}
-    .legal-doc h2{margin:0 0 .75rem;font-size:1.4rem;line-height:1.3}
-    .legal-doc h3{margin:1.5rem 0 .5rem;font-size:1.05rem}
-    .legal-doc p{margin:0 0 1rem;line-height:1.7}
-    /*.legal-doc ul{margin:0 0 1rem;padding-left:1.25rem}*/
-    .legal-doc ul{margin:0 0 1rem;padding-left:2.25rem;list-style-type:"\2013\00a0\00a0"}
-    .legal-doc li{margin:0 0 .4rem;line-height:1.65}
-    .legal-doc address{font-style:normal;line-height:1.7;padding:1rem 1.25rem;border-left:3px solid rgba(128,128,128,.45)}
-    .legal-meta{margin:.25rem 0 0;opacity:.85}
-    .legal-pair{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:1.5rem 0 3rem;font-size:.95rem}
-    .legal-pair a{font-weight:600}
-    .table-scroll{overflow-x:auto;margin:0 0 1.5rem}
-    .facts-table{width:100%;border-collapse:collapse;min-width:34rem}
-    .facts-table th,.facts-table td{text-align:left;vertical-align:top;padding:.75rem 1rem;border:1px solid rgba(128,128,128,.4);line-height:1.55}
-    .facts-table thead th{background:rgba(128,128,128,.14)}
-    .facts-table td.cell-center{text-align:center;white-space:nowrap}
-    .facts-block{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem 2rem;padding:1.25rem 0;border-top:1px solid rgba(128,128,128,.4)}
-    @media (min-width:700px){.facts-block{grid-template-columns:180px minmax(0,1fr)}}
-    .facts-block h2,.facts-block h3{margin:0;font-size:1.1rem}
-    .facts-block p:last-child,.facts-block ul:last-child{margin-bottom:0}
-    .facts-def dt{font-weight:700;margin-top:1rem}
-    .facts-def dd{margin:.25rem 0 0;line-height:1.65}
-    @media print{.site-header,.site-footer,.legal-toc,.skip-link{display:none}}
-  </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -270,7 +233,7 @@
     <div class="legal">
       <div class="legal-top">
         <div class="equal-housing">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 2 14h4v16h20V14h4z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M10 15h12M10 21h12" stroke="#fff" stroke-width="2.4"/></svg>
+          <svg class="equal-housing-symbol" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 2 14h4v16h20V14h4z"/><path d="M10 15h12M10 21h12"/></svg>
           Equal Housing Opportunity
         </div>
 
